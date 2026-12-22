@@ -126,13 +126,13 @@ This information is returned together in a single API response.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+   git clone https://github.com/Athenas03/Hospital.git
    ```
 
 2. Navigate into the project directory:
 
    ```bash
-   cd databaseFinal/DatabaseFinal
+   cd Hospital/databaseFinal/DatabaseFinal
    ```
 
 3. Run the application using Gradle:
@@ -144,7 +144,7 @@ This information is returned together in a single API response.
 
    **Mac/Linux:**
    ```bash
-   ./gradlew bootRun
+   sh gradlew bootRun
    ```
 
 4. The Spring Boot application will start locally at:
