@@ -67,7 +67,12 @@ public class DietitianInfoService {
         }
         DietitianInfo existingDietitian = existingDietitianOptional.get();
 
-        if (dietitianInfo.getCurrentWeight() < 0) {
+        // only the fields sent in the request are changed
+        if (dietitianInfo.getPatientID() != null) {
+            existingDietitian.setPatientID(dietitianInfo.getPatientID());
+        }
+
+        if (dietitianInfo.getCurrentWeight() > 0) {
 
             double newWeight = dietitianInfo.getCurrentWeight();
 
@@ -89,8 +94,7 @@ public class DietitianInfoService {
         if (dietitianInfo.getDoctor() != null) {
             existingDietitian.setDoctor(dietitianInfo.getDoctor());
         }
-        dietitianInfo.setId(id);
-        return finalDatabaseService.saveNewDietitianInfo(dietitianInfo);
+        return finalDatabaseService.saveNewDietitianInfo(existingDietitian);
     }
 
 

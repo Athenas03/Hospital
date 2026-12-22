@@ -53,7 +53,7 @@ public class FinalDatabaseService {
         return patientHospitalRepository.save(hospital);
     }
     public void deleteHospitalRoom(Long roomNumber){
-        patientVitalRepository.deleteById(roomNumber);
+        patientHospitalRepository.deleteById(roomNumber);
     }
 
     //Dietitians
